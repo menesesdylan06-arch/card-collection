@@ -1,0 +1,16 @@
+h1{
+   text-align: center;
+}
+.navbar ul{
+   list-style-type: none;
+   background-color: hsl(0, 0%, 46%);
+   padding: 0%;
+   margin: 0%;
+}
+.navbar a{
+   color: hsl(0, 0%, 100%);
+   text-decoration: none;
+   padding: 15px;
+   display: block;
+   text-align: center;
+}
